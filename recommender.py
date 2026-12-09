@@ -244,6 +244,96 @@ def get_recommendation_item_basedUsu(
     return [book for book, _ in candidates[:count]]
 
 
+def item_based_scores(
+    model: CollaborativeModel, user_id: int
+) -> tuple[np.ndarray, np.ndarray] | None:
+    """Escores item-item de todos os livros para um usuário.
+
+    Retorna (escores por coluna de ``model.book_ids``, colunas já avaliadas)
+    ou ``None`` quando o usuário não tem avaliações no modelo. O escore é a
+    média das notas do usuário ponderada pelo cosseno entre os itens:
+    pred(u, i) = Σ_j sim(i, j)·r_uj / Σ_j |sim(i, j)|. Itens avaliados recebem -inf.
+    """
+    if int(user_id) not in model.user_to_row:
+        return None
+    user_row = model.user_item.getrow(model.user_to_row[int(user_id)])
+    rated_columns = user_row.indices
+    if rated_columns.size == 0:
+        return None
+
+    ratings = user_row.data.astype(float)
+    # As notas são positivas (1 a 5), logo todos os cossenos são >= 0 e
+    # |sim| = sim. Assim, numerador e denominador da média ponderada saem de
+    # dois produtos matriz-vetor, sem materializar a matriz itens × avaliados:
+    #   Σ_j sim(i,j)·r_uj = N · (N_avaliadosᵀ · r)
+    #   Σ_j |sim(i,j)|    = N · (N_avaliadosᵀ · 1)
+    rated_items = model.normalized_items[rated_columns]
+    user_space = rated_items.T @ np.column_stack([ratings, np.ones_like(ratings)])
+    projected = model.normalized_items @ user_space
+    numerator = np.asarray(projected[:, 0], dtype=float).ravel()
+    denominator = np.asarray(projected[:, 1], dtype=float).ravel()
+    scores = np.divide(
+        numerator,
+        denominator,
+        out=np.zeros_like(numerator, dtype=float),
+        where=denominator > 0,
+    )
+    scores[rated_columns] = -np.inf
+    return scores, rated_columns
+
+
+def item_based_order(model: CollaborativeModel, scores: np.ndarray) -> np.ndarray:
+    """Ordena colunas por escore decrescente com desempate pelo book_id.
+
+    Empates são frequentes (ex.: todos os vizinhos com a mesma nota geram o
+    mesmo escore). Arredonda-se o ruído de ponto flutuante e desempata-se
+    pelo book_id, para que o Top-K não dependa da ordem do argsort.
+    """
+    return np.lexsort((model.book_ids, -np.round(scores, 12)))
+
+
+def rank_item_based(
+    user_id: int,
+    books_df: pd.DataFrame,
+    collaborative_model: CollaborativeModel | None,
+    count: int,
+    available_book_ids: set[int] | None = None,
+) -> tuple[list[int], int]:
+    """Top-K item-item e quantidade de posições preenchidas pelo fallback.
+
+    O fallback (``_popular_books``) ordena pela nota média do catálogo
+    (``average_rating`` do Goodreads) e completa a lista quando há menos de K
+    candidatos com escore positivo ou quando o usuário é desconhecido.
+    """
+    result = (
+        item_based_scores(collaborative_model, user_id)
+        if collaborative_model is not None
+        else None
+    )
+    if result is None:
+        return _popular_books(books_df, set(), count), count
+
+    scores, rated_columns = result
+    model = collaborative_model
+    if available_book_ids is None:
+        available_book_ids = set(books_df["id"].astype(int).tolist())
+    recommendations: list[int] = []
+    for column in item_based_order(model, scores):
+        if not np.isfinite(scores[column]) or scores[column] <= 0:
+            break
+        book_id = int(model.book_ids[column])
+        if book_id in available_book_ids:
+            recommendations.append(book_id)
+        if len(recommendations) == count:
+            break
+
+    filled = count - len(recommendations)
+    if filled > 0:
+        excluded = set(model.book_ids[rated_columns].astype(int)) | set(recommendations)
+        recommendations.extend(_popular_books(books_df, excluded, filled))
+    return recommendations, max(0, filled)
+
+
 def get_recommendation_user_based(
     user_id: int,
     ratings_df: pd.DataFrame,
@@ -255,51 +345,5 @@ def get_recommendation_user_based(
 ) -> list[int]:
     """Recomenda por filtragem colaborativa item-item e retorna IDs reais."""
     model = collaborative_model or build_collaborative_model(ratings_df)
-    if model is None or int(user_id) not in model.user_to_row:
-        return _popular_books(books_df, set(), count)
-
-    user_row = model.user_item.getrow(model.user_to_row[int(user_id)])
-    rated_columns = user_row.indices
-    if rated_columns.size == 0:
-        return _popular_books(books_df, set(), count)
-
-    ratings = user_row.data.astype(float)
-    # As notas são positivas (1 a 5), logo todos os cossenos são >= 0 e
-    # |sim| = sim. Assim, numerador e denominador da média ponderada saem de
-    # dois produtos matriz-vetor, sem materializar a matriz itens × avaliados:
-    #   Σ_j sim(i,j)·r_uj = N · (N_avaliadosᵀ · r)
-    #   Σ_j |sim(i,j)|    = N · (N_avaliadosᵀ · 1)
-    rated_items = model.normalized_items[rated_columns]
-    user_space = rated_items.T @ np.column_stack([ratings, np.ones_like(ratings)])
-    projected = model.normalized_items @ user_space
-    scores = np.asarray(projected[:, 0], dtype=float).ravel()
-    denominator = np.asarray(projected[:, 1], dtype=float).ravel()
-    scores = np.divide(
-        scores,
-        denominator,
-        out=np.zeros_like(scores, dtype=float),
-        where=denominator > 0,
-    )
-    scores[rated_columns] = -np.inf
-
-    available_book_ids = set(books_df["id"].astype(int).tolist())
-    # Empates são frequentes (ex.: todos os vizinhos com a mesma nota geram o
-    # mesmo escore). Arredonda-se o ruído de ponto flutuante e desempata-se
-    # pelo book_id, para que o Top-K não dependa da ordem do argsort.
-    ranked_columns = np.lexsort((model.book_ids, -np.round(scores, 12)))
-    recommendations: list[int] = []
-    for column in ranked_columns:
-        if not np.isfinite(scores[column]) or scores[column] <= 0:
-            continue
-        book_id = int(model.book_ids[column])
-        if book_id in available_book_ids:
-            recommendations.append(book_id)
-        if len(recommendations) == count:
-            break
-
-    if len(recommendations) < count:
-        excluded = set(model.book_ids[rated_columns].astype(int)) | set(recommendations)
-        recommendations.extend(
-            _popular_books(books_df, excluded, count - len(recommendations))
-        )
+    recommendations, _ = rank_item_based(user_id, books_df, model, count)
     return recommendations
