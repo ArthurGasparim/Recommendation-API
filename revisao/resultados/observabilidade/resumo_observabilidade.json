@@ -1,0 +1,55 @@
+{
+ "semente": 31,
+ "prometheus_versao": "3.16.0",
+ "grafana_versao": "13.4.0",
+ "intervalo_coleta_s": 1,
+ "inicio": 1796830521.4794354,
+ "fim": 1796831916.2200859,
+ "alertas": [
+  {
+   "alerta": "LatenciaP95Elevada",
+   "cenario": "latência, sem resposta",
+   "atraso_s": 4.7,
+   "series": 3
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "cenario": "latência, com resposta",
+   "atraso_s": 2.4,
+   "series": 3
+  },
+  {
+   "alerta": "FalhasDeDependencia",
+   "cenario": "indisponibilidade, sem resposta",
+   "atraso_s": 5.4,
+   "series": 3
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "cenario": "indisponibilidade, com resposta",
+   "atraso_s": 2.3,
+   "series": 3
+  },
+  {
+   "alerta": "QualidadeDosDadosDegradada",
+   "cenario": "corrupção, sem resposta",
+   "atraso_s": 2.3,
+   "series": 3
+  },
+  {
+   "alerta": "DetectorDeDadosAcimaDoLimiar",
+   "cenario": "push",
+   "atraso_s": 1.5,
+   "series": 1
+  },
+  {
+   "alerta": "DetectorDeDadosAcimaDoLimiar",
+   "cenario": "deslocamento abrupto",
+   "atraso_s": 2.0,
+   "series": 1
+  }
+ ],
+ "indevidos": 0,
+ "janelas_sem_alerta": [],
+ "observacao": "Houve 0 disparo(s) fora da perturbação correspondente e 0 janela(s) de falha sem o alerta esperado. Os atrasos são o máximo entre os modelos; para os alertas de dados, a referência é a publicação da métrica da condição, pois a detecção ocorre antes da avaliação."
+}

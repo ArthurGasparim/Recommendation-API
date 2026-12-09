@@ -1,0 +1,37 @@
+modelo,cenario,comparacao,diferenca_media,ic95_inf,ic95_sup,sementes_com_queda,sementes_iguais,sementes_com_aumento,identico_em_todas,classificacao
+popularity,push_attack,sem resposta − inicial,-0.0011093841,-0.0013259731575000003,-0.0009090836516666668,30,0,0,False,queda
+popularity,push_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,nuke_attack,sem resposta − inicial,0.0009360617666666665,0.00033364406083333334,0.001547571572499999,6,0,24,False,aumento
+popularity,nuke_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,data_corruption,sem resposta − inicial,2.8019066666666684e-05,-0.00021020542583333334,0.0002645790849999999,13,0,17,False,sem diferença detectável
+popularity,data_corruption,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,distribution_drift,sem resposta − inicial,-6.734280000000001e-05,-0.00024950074750000004,0.00010900554416666655,16,1,13,False,sem diferença detectável
+popularity,distribution_drift,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,latency_degradation,sem resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,latency_degradation,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+popularity,dependency_outage,sem resposta − inicial,-0.0009429855,-0.0012093317899999998,-0.0007038175883333337,26,4,0,False,queda
+popularity,dependency_outage,com resposta − inicial,-0.0001186124,-0.00020313689083333332,-5.209419750000001e-05,8,22,0,False,queda
+content_tags,push_attack,sem resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,push_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,nuke_attack,sem resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,nuke_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,data_corruption,sem resposta − inicial,0.00033110576666666656,-0.0005590247974999998,0.0011852778024999998,12,0,18,False,sem diferença detectável
+content_tags,data_corruption,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,distribution_drift,sem resposta − inicial,-0.0014098974666666665,-0.001990474743333333,-0.0008488521008333336,23,0,7,False,queda
+content_tags,distribution_drift,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,latency_degradation,sem resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+content_tags,latency_degradation,com resposta − inicial,-0.0005640169666666666,-0.0009895449058333332,-0.00015073497166666672,19,0,11,False,queda
+content_tags,dependency_outage,sem resposta − inicial,-0.0014055344666666666,-0.0017323552658333333,-0.0011109530375,29,1,0,False,queda
+content_tags,dependency_outage,com resposta − inicial,-0.0006967097666666668,-0.0011607897866666667,-0.0002628531408333334,21,0,9,False,queda
+item_item,push_attack,sem resposta − inicial,-0.0005875321333333333,-0.0007510183583333333,-0.00043067003666666685,29,0,1,False,queda
+item_item,push_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+item_item,nuke_attack,sem resposta − inicial,-7.437016666666665e-05,-0.00021821100083333332,7.591289416666656e-05,19,0,11,False,sem diferença detectável
+item_item,nuke_attack,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+item_item,data_corruption,sem resposta − inicial,0.0032966157666666665,0.0027614521358333335,0.0038212230575,0,0,30,False,aumento
+item_item,data_corruption,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+item_item,distribution_drift,sem resposta − inicial,-0.0033819832,-0.004146693231666667,-0.002674721135833334,28,0,2,False,queda
+item_item,distribution_drift,com resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+item_item,latency_degradation,sem resposta − inicial,0.0,0.0,0.0,0,30,0,True,igual
+item_item,latency_degradation,com resposta − inicial,-0.002901584166666666,-0.0035992788383333333,-0.0021819688575,30,0,0,False,queda
+item_item,dependency_outage,sem resposta − inicial,-0.002438604366666667,-0.002956038441666667,-0.0019520447466666673,30,0,0,False,queda
+item_item,dependency_outage,com resposta − inicial,-0.0031146408,-0.0038402106466666665,-0.002394562255,29,0,1,False,queda

@@ -1,0 +1,7 @@
+cenario,estado,p50_ms,media_ms,p95_ms,requisicoes
+latency_degradation,inicial,12.887,9.170899977777779,15.358,90000
+latency_degradation,sem resposta,13.307,23.594511966666666,68.748,90000
+latency_degradation,com resposta,0.302,6.865434877777777,14.970050000000004,90000
+dependency_outage,inicial,12.887,9.170899977777779,15.358,90000
+dependency_outage,sem resposta,12.326,7.609842288888888,15.395,90000
+dependency_outage,com resposta,0.262,6.432378755555556,15.169050000000004,90000

@@ -1,0 +1,237 @@
+{
+  "sementes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "usuarios_por_semente": 1000,
+  "dados": {
+    "schema": "atual (book_id interno, goodreads_book_id externo, ratings em ordem cronológica)",
+    "books": 10000,
+    "ratings_raw_rows": 5976479,
+    "ratings_rows_in_duplicated_pairs": 0,
+    "ratings_rows_removed_by_consolidation": 0,
+    "pairs_with_fractional_mean": 0,
+    "pairs_where_half_up_differs_from_bankers": 0,
+    "ratings_persisted": 5976479,
+    "users": 53424,
+    "book_tags_rows": 999904,
+    "to_read_rows": 912705,
+    "rounding_rule": "média dos pares repetidos, floor(x + 0,5), limitada a [1, 5]",
+    "max_ratings_per_book": 22806,
+    "median_ratings_per_book": 248.0
+  },
+  "registros_treino_media": 5975479.0,
+  "usuarios_elegiveis": 37981,
+  "vazamento_quero_ler_removido_total": 77,
+  "tempo_por_semente_s": 589.5785333333332,
+  "alvos": [
+    {
+      "push_target_book_id": 7776,
+      "push_target_training_count": 149,
+      "nuke_target_book_id": 119,
+      "nuke_target_training_count": 7542
+    },
+    {
+      "push_target_book_id": 7853,
+      "push_target_training_count": 153,
+      "nuke_target_book_id": 59,
+      "nuke_target_training_count": 9389
+    },
+    {
+      "push_target_book_id": 7270,
+      "push_target_training_count": 132,
+      "nuke_target_book_id": 119,
+      "nuke_target_training_count": 7541
+    },
+    {
+      "push_target_book_id": 9155,
+      "push_target_training_count": 137,
+      "nuke_target_book_id": 31,
+      "nuke_target_training_count": 12727
+    },
+    {
+      "push_target_book_id": 7654,
+      "push_target_training_count": 115,
+      "nuke_target_book_id": 87,
+      "nuke_target_training_count": 6465
+    },
+    {
+      "push_target_book_id": 8862,
+      "push_target_training_count": 120,
+      "nuke_target_book_id": 4,
+      "nuke_target_training_count": 19087
+    },
+    {
+      "push_target_book_id": 7495,
+      "push_target_training_count": 150,
+      "nuke_target_book_id": 39,
+      "nuke_target_training_count": 10691
+    },
+    {
+      "push_target_book_id": 6434,
+      "push_target_training_count": 143,
+      "nuke_target_book_id": 51,
+      "nuke_target_training_count": 6504
+    },
+    {
+      "push_target_book_id": 8146,
+      "push_target_training_count": 124,
+      "nuke_target_book_id": 113,
+      "nuke_target_training_count": 6944
+    },
+    {
+      "push_target_book_id": 8872,
+      "push_target_training_count": 136,
+      "nuke_target_book_id": 1,
+      "nuke_target_training_count": 22805
+    },
+    {
+      "push_target_book_id": 9417,
+      "push_target_training_count": 130,
+      "nuke_target_book_id": 67,
+      "nuke_target_training_count": 7662
+    },
+    {
+      "push_target_book_id": 5081,
+      "push_target_training_count": 137,
+      "nuke_target_book_id": 131,
+      "nuke_target_training_count": 7458
+    },
+    {
+      "push_target_book_id": 7008,
+      "push_target_training_count": 153,
+      "nuke_target_book_id": 11,
+      "nuke_target_training_count": 12697
+    },
+    {
+      "push_target_book_id": 9622,
+      "push_target_training_count": 153,
+      "nuke_target_book_id": 55,
+      "nuke_target_training_count": 9611
+    },
+    {
+      "push_target_book_id": 6435,
+      "push_target_training_count": 151,
+      "nuke_target_book_id": 116,
+      "nuke_target_training_count": 7214
+    },
+    {
+      "push_target_book_id": 7945,
+      "push_target_training_count": 139,
+      "nuke_target_book_id": 116,
+      "nuke_target_training_count": 7214
+    },
+    {
+      "push_target_book_id": 3266,
+      "push_target_training_count": 147,
+      "nuke_target_book_id": 7,
+      "nuke_target_training_count": 15558
+    },
+    {
+      "push_target_book_id": 7526,
+      "push_target_training_count": 115,
+      "nuke_target_book_id": 11,
+      "nuke_target_training_count": 12697
+    },
+    {
+      "push_target_book_id": 6643,
+      "push_target_training_count": 138,
+      "nuke_target_book_id": 39,
+      "nuke_target_training_count": 10692
+    },
+    {
+      "push_target_book_id": 8887,
+      "push_target_training_count": 142,
+      "nuke_target_book_id": 16,
+      "nuke_target_training_count": 14382
+    },
+    {
+      "push_target_book_id": 8125,
+      "push_target_training_count": 131,
+      "nuke_target_book_id": 25,
+      "nuke_target_training_count": 15302
+    },
+    {
+      "push_target_book_id": 8194,
+      "push_target_training_count": 127,
+      "nuke_target_book_id": 154,
+      "nuke_target_training_count": 6421
+    },
+    {
+      "push_target_book_id": 8996,
+      "push_target_training_count": 125,
+      "nuke_target_book_id": 57,
+      "nuke_target_training_count": 8383
+    },
+    {
+      "push_target_book_id": 9805,
+      "push_target_training_count": 127,
+      "nuke_target_book_id": 67,
+      "nuke_target_training_count": 7662
+    },
+    {
+      "push_target_book_id": 9137,
+      "push_target_training_count": 127,
+      "nuke_target_book_id": 9,
+      "nuke_target_training_count": 13451
+    },
+    {
+      "push_target_book_id": 8720,
+      "push_target_training_count": 117,
+      "nuke_target_book_id": 51,
+      "nuke_target_training_count": 6504
+    },
+    {
+      "push_target_book_id": 6077,
+      "push_target_training_count": 146,
+      "nuke_target_book_id": 67,
+      "nuke_target_training_count": 7662
+    },
+    {
+      "push_target_book_id": 8459,
+      "push_target_training_count": 149,
+      "nuke_target_book_id": 129,
+      "nuke_target_training_count": 6307
+    },
+    {
+      "push_target_book_id": 9628,
+      "push_target_training_count": 149,
+      "nuke_target_book_id": 51,
+      "nuke_target_training_count": 6504
+    },
+    {
+      "push_target_book_id": 9034,
+      "push_target_training_count": 138,
+      "nuke_target_book_id": 10,
+      "nuke_target_training_count": 13444
+    }
+  ]
+}

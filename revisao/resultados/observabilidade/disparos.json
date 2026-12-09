@@ -1,0 +1,195 @@
+{
+ "medidas": [
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "content_tags",
+   "attack": "dependency_outage",
+   "mode": "com",
+   "primeiro": 1796831806.479,
+   "ultimo": 1796831812.479,
+   "referencia": "fault_start",
+   "atraso_s": 1.7
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "item_item",
+   "attack": "dependency_outage",
+   "mode": "com",
+   "primeiro": 1796831877.479,
+   "ultimo": 1796831883.479,
+   "referencia": "fault_start",
+   "atraso_s": 2.0
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "popularity",
+   "attack": "dependency_outage",
+   "mode": "com",
+   "primeiro": 1796831746.479,
+   "ultimo": 1796831751.479,
+   "referencia": "fault_start",
+   "atraso_s": 2.3
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "content_tags",
+   "attack": "latency_degradation",
+   "mode": "com",
+   "primeiro": 1796831604.479,
+   "ultimo": 1796831610.479,
+   "referencia": "fault_start",
+   "atraso_s": 2.0
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "item_item",
+   "attack": "latency_degradation",
+   "mode": "com",
+   "primeiro": 1796831694.479,
+   "ultimo": 1796831700.479,
+   "referencia": "fault_start",
+   "atraso_s": 2.1
+  },
+  {
+   "alerta": "CircuitBreakerAberto",
+   "model": "popularity",
+   "attack": "latency_degradation",
+   "mode": "com",
+   "primeiro": 1796831525.479,
+   "ultimo": 1796831530.479,
+   "referencia": "fault_start",
+   "atraso_s": 2.4
+  },
+  {
+   "alerta": "DetectorDeDadosAcimaDoLimiar",
+   "model": null,
+   "attack": "distribution_drift",
+   "mode": null,
+   "primeiro": 1796831307.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition_start",
+   "atraso_s": 2.0
+  },
+  {
+   "alerta": "DetectorDeDadosAcimaDoLimiar",
+   "model": null,
+   "attack": "nuke_attack",
+   "mode": null,
+   "primeiro": 1796830872.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition_start",
+   "atraso_s": 2.3
+  },
+  {
+   "alerta": "DetectorDeDadosAcimaDoLimiar",
+   "model": null,
+   "attack": "push_attack",
+   "mode": null,
+   "primeiro": 1796830633.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition_start",
+   "atraso_s": 1.5
+  },
+  {
+   "alerta": "FalhasDeDependencia",
+   "model": "item_item",
+   "attack": "dependency_outage",
+   "mode": "com",
+   "primeiro": 1796831882.479,
+   "ultimo": 1796831882.479,
+   "referencia": "fault_start",
+   "atraso_s": 7.0
+  },
+  {
+   "alerta": "FalhasDeDependencia",
+   "model": "content_tags",
+   "attack": "dependency_outage",
+   "mode": "sem",
+   "primeiro": 1796831774.479,
+   "ultimo": 1796831782.479,
+   "referencia": "fault_start",
+   "atraso_s": 5.4
+  },
+  {
+   "alerta": "FalhasDeDependencia",
+   "model": "item_item",
+   "attack": "dependency_outage",
+   "mode": "sem",
+   "primeiro": 1796831844.479,
+   "ultimo": 1796831852.479,
+   "referencia": "fault_start",
+   "atraso_s": 5.3
+  },
+  {
+   "alerta": "FalhasDeDependencia",
+   "model": "popularity",
+   "attack": "dependency_outage",
+   "mode": "sem",
+   "primeiro": 1796831727.479,
+   "ultimo": 1796831733.479,
+   "referencia": "fault_start",
+   "atraso_s": 4.6
+  },
+  {
+   "alerta": "LatenciaP95Elevada",
+   "model": "content_tags",
+   "attack": "latency_degradation",
+   "mode": "sem",
+   "primeiro": 1796831552.479,
+   "ultimo": 1796831579.479,
+   "referencia": "fault_start",
+   "atraso_s": 3.9
+  },
+  {
+   "alerta": "LatenciaP95Elevada",
+   "model": "item_item",
+   "attack": "latency_degradation",
+   "mode": "sem",
+   "primeiro": 1796831641.479,
+   "ultimo": 1796831668.479,
+   "referencia": "fault_start",
+   "atraso_s": 3.7
+  },
+  {
+   "alerta": "LatenciaP95Elevada",
+   "model": "popularity",
+   "attack": "latency_degradation",
+   "mode": "sem",
+   "primeiro": 1796831492.479,
+   "ultimo": 1796831511.479,
+   "referencia": "fault_start",
+   "atraso_s": 4.7
+  },
+  {
+   "alerta": "QualidadeDosDadosDegradada",
+   "model": "content_tags",
+   "attack": "data_corruption",
+   "mode": "sem",
+   "primeiro": 1796831166.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition",
+   "atraso_s": 2.3
+  },
+  {
+   "alerta": "QualidadeDosDadosDegradada",
+   "model": "item_item",
+   "attack": "data_corruption",
+   "mode": "sem",
+   "primeiro": 1796831244.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition",
+   "atraso_s": 1.6
+  },
+  {
+   "alerta": "QualidadeDosDadosDegradada",
+   "model": "popularity",
+   "attack": "data_corruption",
+   "mode": "sem",
+   "primeiro": 1796831105.479,
+   "ultimo": 1796831901.479,
+   "referencia": "condition",
+   "atraso_s": 1.9
+  }
+ ],
+ "indevidos": []
+}

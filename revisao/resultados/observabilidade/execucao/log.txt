@@ -1,0 +1,44 @@
+dados: {"schema": "atual (book_id interno, goodreads_book_id externo, ratings em ordem cronológica)", "books": 10000, "ratings_raw_rows": 5976479, "ratings_rows_in_duplicated_pairs": 0, "ratings_rows_removed_by_consolidation": 0, "pairs_with_fractional_mean": 0, "pairs_where_half_up_differs_from_bankers": 0, "ratings_persisted": 5976479, "users": 53424, "book_tags_rows": 999904, "to_read_rows": 912705, "rounding_rule": "média dos pares repetidos, floor(x + 0,5), limitada a [1, 5]", "max_ratings_per_book": 22806, "median_ratings_per_book": 248.0}
+[semente 31] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+[semente 31] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 31] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 31] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 31] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 31] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 31] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 31] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 31] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 31] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 31] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 31] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 31] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 31] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 31] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 31] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 31] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 31] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 31] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 31] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 31] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 31] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 31] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 31] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 31] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 31] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 31] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 31] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 31] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 31] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 31] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 31] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 31] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 31] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 31] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 31] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 31] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 31] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 31] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 31] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 31] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 31] 36/36 Consolidando as comparações e preparando o relatório
+concluída: /home/arthur/AWS/projeto-iniciacao/Recommendation-API/revisao/resultados/observabilidade/execucao/seed_31.json.gz

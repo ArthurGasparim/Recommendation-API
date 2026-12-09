@@ -1,0 +1,1290 @@
+[semente 1] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+[semente 2] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+[semente 3] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+[semente 4] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+[semente 1] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 2] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 3] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 4] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 3] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 2] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 1] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 4] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 3] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 2] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 1] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 4] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 3] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 2] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 1] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 4] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 3] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 1] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 2] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 4] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 3] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 1] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 2] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 4] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 1] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 3] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 2] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 4] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 3] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 1] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 2] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 4] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 3] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 1] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 2] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 4] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 3] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 2] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 1] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 4] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 3] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 2] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 1] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 4] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 3] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 2] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 1] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 3] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 2] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 4] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 1] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 4] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 3] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 2] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 1] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 4] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 3] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 2] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 1] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 4] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 3] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 2] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 1] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 4] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 3] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 2] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 1] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 4] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 3] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 3] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 2] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 1] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 2] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 1] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 4] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 4] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 3] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 2] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 1] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 4] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 3] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 2] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 1] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 4] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 3] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 2] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 1] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 4] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 3] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 2] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 1] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 4] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 3] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 3] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 2] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 1] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 2] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 1] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 4] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 4] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 3] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 2] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 1] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 4] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 3] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 2] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 1] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 4] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 3] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 2] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 1] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 4] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 3] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 2] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 1] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 4] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 3] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 2] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 3] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 1] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 4] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 2] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 1] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 4] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 3] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 2] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 1] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 4] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 3] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 2] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 1] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 4] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 3] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 2] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 1] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 4] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 3] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 3] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 3] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 2] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 1] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 2] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 4] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 1] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 2] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 4] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 1] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 4] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 3] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 2] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 1] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 4] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 3] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 1] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 4] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 2] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 3] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 4] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 1] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 2] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 3] 36/36 Consolidando as comparações e preparando o relatório
+[semente 5] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_3.json.gz
+[semente 4] 36/36 Consolidando as comparações e preparando o relatório
+[semente 1] 36/36 Consolidando as comparações e preparando o relatório
+[semente 6] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_4.json.gz
+[semente 7] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_1.json.gz
+[semente 2] 36/36 Consolidando as comparações e preparando o relatório
+[semente 5] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 8] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_2.json.gz
+[semente 6] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 7] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 8] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 5] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 5] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 6] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 7] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 6] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 8] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 7] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 8] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 5] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 6] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 7] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 8] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 5] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 6] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 7] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 8] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 5] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 5] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 6] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 7] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 8] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 6] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 7] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 8] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 5] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 6] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 7] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 8] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 5] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 6] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 7] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 8] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 5] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 6] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 7] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 8] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 5] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 7] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 6] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 8] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 5] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 5] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 7] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 6] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 8] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 7] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 6] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 8] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 5] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 7] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 6] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 8] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 5] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 7] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 6] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 8] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 5] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 7] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 6] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 8] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 5] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 5] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 5] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 7] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 8] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 6] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 7] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 8] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 7] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 6] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 8] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 6] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 5] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 7] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 8] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 6] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 5] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 7] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 8] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 6] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 5] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 7] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 8] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 6] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 5] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 5] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 5] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 7] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 8] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 6] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 7] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 8] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 7] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 6] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 8] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 6] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 5] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 7] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 8] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 6] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 5] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 7] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 8] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 6] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 5] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 7] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 8] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 6] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 5] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 7] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 8] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 6] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 5] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 5] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 7] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 8] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 7] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 6] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 8] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 6] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 5] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 7] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 8] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 6] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 5] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 7] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 8] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 6] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 5] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 7] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 8] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 6] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 5] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 5] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 5] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 7] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 7] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 8] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 7] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 8] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 8] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 6] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 6] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 6] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 5] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 7] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 8] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 6] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 5] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 7] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 8] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 6] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 5] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 8] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 7] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 6] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 5] 36/36 Consolidando as comparações e preparando o relatório
+[semente 9] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_5.json.gz
+[semente 9] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 7] 36/36 Consolidando as comparações e preparando o relatório
+[semente 8] 36/36 Consolidando as comparações e preparando o relatório
+[semente 10] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_7.json.gz
+[semente 11] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_8.json.gz
+[semente 6] 36/36 Consolidando as comparações e preparando o relatório
+[semente 12] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_6.json.gz
+[semente 11] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 10] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 12] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 9] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 9] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 11] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 10] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 10] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 11] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 12] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 12] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 9] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 10] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 11] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 12] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 9] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 9] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 9] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 10] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 11] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 12] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 10] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 11] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 10] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 11] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 12] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 12] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 9] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 10] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 11] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 12] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 9] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 10] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 11] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 12] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 9] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 10] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 11] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 12] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 9] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 9] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 9] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 10] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 11] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 12] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 10] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 11] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 10] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 12] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 11] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 12] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 9] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 10] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 11] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 12] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 9] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 10] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 12] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 11] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 9] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 10] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 11] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 12] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 9] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 9] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 9] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 10] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 11] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 12] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 10] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 10] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 11] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 12] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 11] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 12] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 9] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 10] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 11] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 12] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 9] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 10] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 12] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 11] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 9] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 10] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 12] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 11] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 9] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 9] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 9] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 10] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 11] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 12] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 10] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 10] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 11] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 12] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 11] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 12] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 9] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 10] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 12] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 11] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 9] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 10] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 12] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 11] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 9] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 10] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 12] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 11] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 9] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 10] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 12] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 11] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 9] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 9] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 10] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 10] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 12] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 11] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 12] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 11] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 9] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 10] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 12] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 11] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 9] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 10] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 12] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 11] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 9] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 10] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 12] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 11] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 9] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 9] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 9] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 10] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 10] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 10] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 12] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 11] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 12] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 11] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 12] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 11] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 9] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 10] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 9] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 12] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 11] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 10] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 12] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 11] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 9] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 10] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 9] 36/36 Consolidando as comparações e preparando o relatório
+[semente 13] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_9.json.gz
+[semente 11] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 12] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 13] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 10] 36/36 Consolidando as comparações e preparando o relatório
+[semente 14] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_10.json.gz
+[semente 11] 36/36 Consolidando as comparações e preparando o relatório
+[semente 12] 36/36 Consolidando as comparações e preparando o relatório
+[semente 15] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_11.json.gz
+[semente 16] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_12.json.gz
+[semente 14] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 15] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 16] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 13] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 13] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 14] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 14] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 15] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 16] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 15] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 16] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 13] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 14] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 15] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 16] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 13] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 13] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 13] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 14] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 15] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 16] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 14] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 14] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 15] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 16] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 15] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 16] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 13] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 14] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 15] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 16] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 13] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 14] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 15] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 16] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 13] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 14] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 15] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 16] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 13] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 13] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 13] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 14] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 15] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 16] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 14] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 14] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 15] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 16] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 15] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 16] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 13] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 14] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 15] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 16] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 13] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 14] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 15] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 16] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 13] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 14] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 15] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 16] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 13] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 13] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 13] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 14] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 14] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 14] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 15] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 16] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 15] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 15] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 16] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 16] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 13] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 14] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 15] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 16] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 13] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 14] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 15] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 16] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 13] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 14] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 15] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 16] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 13] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 13] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 13] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 14] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 15] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 14] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 14] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 16] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 15] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 15] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 16] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 16] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 13] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 14] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 15] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 16] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 13] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 14] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 15] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 16] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 13] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 14] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 15] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 16] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 13] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 14] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 15] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 16] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 13] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 13] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 14] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 14] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 15] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 15] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 16] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 16] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 13] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 14] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 13] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 15] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 16] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 14] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 15] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 16] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 13] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 14] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 13] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 13] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 13] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 15] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 16] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 14] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 14] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 14] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 15] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 15] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 13] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 15] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 16] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 16] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 16] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 13] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 14] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 15] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 16] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 14] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 15] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 13] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 16] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 14] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 13] 36/36 Consolidando as comparações e preparando o relatório
+[semente 17] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_13.json.gz
+[semente 15] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 16] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 17] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 14] 36/36 Consolidando as comparações e preparando o relatório
+[semente 18] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_14.json.gz
+[semente 15] 36/36 Consolidando as comparações e preparando o relatório
+[semente 19] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_15.json.gz
+[semente 18] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 16] 36/36 Consolidando as comparações e preparando o relatório
+[semente 20] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_16.json.gz
+[semente 19] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 20] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 17] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 17] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 18] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 18] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 19] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 19] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 20] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 20] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 17] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 18] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 19] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 20] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 17] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 17] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 17] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 18] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 19] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 20] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 18] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 18] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 19] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 19] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 20] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 20] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 17] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 18] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 19] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 20] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 17] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 18] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 19] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 20] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 17] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 18] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 19] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 20] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 17] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 17] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 17] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 18] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 19] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 20] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 18] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 18] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 19] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 19] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 20] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 20] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 17] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 18] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 19] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 20] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 17] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 18] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 19] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 20] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 17] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 18] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 19] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 20] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 17] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 17] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 17] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 18] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 19] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 20] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 18] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 19] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 18] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 19] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 20] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 20] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 17] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 18] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 19] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 20] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 17] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 19] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 18] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 20] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 17] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 19] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 18] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 20] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 17] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 17] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 17] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 19] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 18] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 20] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 19] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 18] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 19] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 18] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 20] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 20] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 17] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 19] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 18] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 20] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 17] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 19] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 18] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 20] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 17] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 19] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 18] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 20] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 17] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 19] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 18] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 20] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 17] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 17] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 19] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 18] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 19] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 18] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 20] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 20] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 17] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 17] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 19] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 18] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 20] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 19] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 18] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 20] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 17] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 17] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 17] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 17] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 19] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 18] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 20] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 17] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 19] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 19] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 18] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 19] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 18] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 18] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 20] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 20] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 20] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 17] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 19] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 18] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 20] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 17] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 19] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 18] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 20] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 17] 36/36 Consolidando as comparações e preparando o relatório
+[semente 21] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_17.json.gz
+[semente 21] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 19] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 18] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 20] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 19] 36/36 Consolidando as comparações e preparando o relatório
+[semente 18] 36/36 Consolidando as comparações e preparando o relatório
+[semente 22] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_19.json.gz
+[semente 23] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_18.json.gz
+[semente 20] 36/36 Consolidando as comparações e preparando o relatório
+[semente 24] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_20.json.gz
+[semente 22] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 23] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 24] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 21] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 21] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 22] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 23] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 22] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 23] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 24] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 24] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 21] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 22] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 23] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 24] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 21] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 21] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 21] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 22] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 23] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 24] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 22] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 23] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 22] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 23] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 24] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 24] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 21] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 22] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 23] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 24] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 21] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 22] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 23] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 24] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 21] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 22] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 23] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 24] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 21] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 21] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 21] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 22] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 23] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 24] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 22] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 23] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 22] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 23] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 24] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 24] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 21] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 22] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 23] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 24] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 21] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 22] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 23] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 24] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 21] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 22] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 23] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 24] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 21] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 21] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 21] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 22] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 23] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 22] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 22] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 23] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 24] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 23] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 21] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 24] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 24] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 22] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 21] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 23] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 24] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 22] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 23] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 21] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 24] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 22] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 21] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 23] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 24] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 21] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 21] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 22] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 23] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 24] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 22] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 21] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 23] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 22] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 23] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 24] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 24] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 21] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 22] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 23] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 24] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 21] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 22] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 23] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 24] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 21] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 22] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 23] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 24] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 21] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 22] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 23] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 21] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 24] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 22] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 23] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 22] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 23] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 24] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 24] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 21] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 21] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 22] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 23] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 24] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 22] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 23] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 24] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 21] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 21] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 21] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 21] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 22] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 23] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 24] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 21] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 22] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 22] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 23] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 22] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 23] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 23] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 24] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 24] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 24] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 21] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 22] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 23] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 24] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 21] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 22] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 23] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 24] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 21] 36/36 Consolidando as comparações e preparando o relatório
+[semente 25] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_21.json.gz
+[semente 25] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 22] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 23] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 24] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 22] 36/36 Consolidando as comparações e preparando o relatório
+[semente 26] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_22.json.gz
+[semente 23] 36/36 Consolidando as comparações e preparando o relatório
+[semente 27] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_23.json.gz
+[semente 24] 36/36 Consolidando as comparações e preparando o relatório
+[semente 28] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_24.json.gz
+[semente 26] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 27] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 28] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 25] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 25] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 26] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 27] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 26] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 27] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 28] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 28] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 25] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 26] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 27] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 28] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 25] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 25] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 25] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 26] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 27] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 28] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 26] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 27] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 26] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 27] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 28] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 28] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 25] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 27] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 26] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 28] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 25] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 27] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 26] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 28] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 25] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 27] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 26] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 28] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 25] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 25] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 25] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 27] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 26] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 28] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 27] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 27] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 26] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 26] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 28] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 28] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 25] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 27] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 26] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 28] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 25] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 27] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 26] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 28] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 25] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 27] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 26] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 28] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 25] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 25] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 25] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 27] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 25] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 27] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 26] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 27] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 28] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 26] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 26] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 28] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 28] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 25] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 27] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 26] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 28] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 25] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 27] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 26] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 28] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 25] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 25] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 27] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 25] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 26] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 28] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 27] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 25] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 26] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 27] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 27] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 28] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 26] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 26] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 28] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 28] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 25] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 27] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 26] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 28] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 25] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 27] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 26] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 28] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 25] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 27] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 26] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 28] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 25] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 25] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 27] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 26] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 28] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 27] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 27] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 26] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 26] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 28] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 28] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 25] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 25] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 27] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 26] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 28] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 27] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 26] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 28] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 25] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 25] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 25] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 25] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 27] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 26] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 28] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 25] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 27] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 27] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 27] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 26] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 26] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 26] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 25] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 28] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 28] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 28] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 27] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 26] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 25] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 28] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 27] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 26] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 25] 36/36 Consolidando as comparações e preparando o relatório
+[semente 29] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_25.json.gz
+[semente 28] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 29] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 27] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 26] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 28] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 27] 36/36 Consolidando as comparações e preparando o relatório
+[semente 30] 0/36 Preparando recorte compartilhado e índice vetorial de tags
+concluída: revisao/resultados/execucoes/seed_27.json.gz
+[semente 30] 0/36 Linhas de base adicionais: popularidade por contagem e sensibilidade do conteúdo
+[semente 26] 36/36 Consolidando as comparações e preparando o relatório
+concluída: revisao/resultados/execucoes/seed_26.json.gz
+[semente 28] 36/36 Consolidando as comparações e preparando o relatório
+concluída: revisao/resultados/execucoes/seed_28.json.gz
+[semente 29] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 29] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 30] 0/36 Popularidade regularizada: calculando baseline compartilhado
+[semente 30] 0/36 Conteúdo por tags: calculando baseline compartilhado
+[semente 29] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 30] 0/36 Colaborativo item-item: calculando baseline compartilhado
+[semente 29] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 29] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 29] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 30] 0/36 Popularidade regularizada × Push attack: executando sem resposta
+[semente 30] 1/36 Popularidade regularizada × Push attack: executando com resposta
+[semente 30] 2/36 Conteúdo por tags × Push attack: executando sem resposta
+[semente 29] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 30] 3/36 Conteúdo por tags × Push attack: executando com resposta
+[semente 29] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 30] 4/36 Colaborativo item-item × Push attack: executando sem resposta
+[semente 29] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 30] 5/36 Colaborativo item-item × Push attack: executando com resposta
+[semente 29] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 29] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 29] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 30] 6/36 Popularidade regularizada × Nuke attack: executando sem resposta
+[semente 30] 7/36 Popularidade regularizada × Nuke attack: executando com resposta
+[semente 30] 8/36 Conteúdo por tags × Nuke attack: executando sem resposta
+[semente 29] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 30] 9/36 Conteúdo por tags × Nuke attack: executando com resposta
+[semente 29] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 30] 10/36 Colaborativo item-item × Nuke attack: executando sem resposta
+[semente 29] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 30] 11/36 Colaborativo item-item × Nuke attack: executando com resposta
+[semente 29] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 29] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 29] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 29] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 30] 12/36 Popularidade regularizada × Corrupção de dados: executando sem resposta
+[semente 30] 13/36 Popularidade regularizada × Corrupção de dados: executando com resposta
+[semente 30] 14/36 Conteúdo por tags × Corrupção de dados: executando sem resposta
+[semente 29] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 30] 15/36 Conteúdo por tags × Corrupção de dados: executando com resposta
+[semente 29] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 30] 16/36 Colaborativo item-item × Corrupção de dados: executando sem resposta
+[semente 29] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 29] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 29] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 30] 17/36 Colaborativo item-item × Corrupção de dados: executando com resposta
+[semente 29] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 30] 18/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 30] 19/36 Popularidade regularizada × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 30] 20/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 29] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 30] 21/36 Conteúdo por tags × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 29] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 30] 22/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando sem resposta
+[semente 29] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 30] 23/36 Colaborativo item-item × Deslocamento abrupto de distribuição (sintético): executando com resposta
+[semente 29] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 29] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 30] 24/36 Popularidade regularizada × Degradação de latência: executando sem resposta
+[semente 30] 25/36 Popularidade regularizada × Degradação de latência: executando com resposta
+[semente 30] 26/36 Conteúdo por tags × Degradação de latência: executando sem resposta
+[semente 29] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 29] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 30] 27/36 Conteúdo por tags × Degradação de latência: executando com resposta
+[semente 30] 28/36 Colaborativo item-item × Degradação de latência: executando sem resposta
+[semente 29] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 29] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 29] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 29] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 30] 29/36 Colaborativo item-item × Degradação de latência: executando com resposta
+[semente 29] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 30] 30/36 Popularidade regularizada × Indisponibilidade: executando sem resposta
+[semente 30] 31/36 Popularidade regularizada × Indisponibilidade: executando com resposta
+[semente 30] 32/36 Conteúdo por tags × Indisponibilidade: executando sem resposta
+[semente 29] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 30] 33/36 Conteúdo por tags × Indisponibilidade: executando com resposta
+[semente 29] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 30] 34/36 Colaborativo item-item × Indisponibilidade: executando sem resposta
+[semente 29] 36/36 Consolidando as comparações e preparando o relatório
+concluída: revisao/resultados/execucoes/seed_29.json.gz
+[semente 30] 35/36 Colaborativo item-item × Indisponibilidade: executando com resposta
+[semente 30] 36/36 Consolidando as comparações e preparando o relatório
+concluída: revisao/resultados/execucoes/seed_30.json.gz

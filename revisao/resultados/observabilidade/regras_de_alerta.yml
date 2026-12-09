@@ -1,0 +1,37 @@
+# Alertas avaliados durante a bateria. Os limiares são fixos e declarados;
+# o tempo até o disparo é medido contra o início da janela de falha.
+groups:
+  - name: bateria-revisao
+    rules:
+      - alert: LatenciaP95Elevada
+        expr: |
+          histogram_quantile(0.95,
+            sum by (le, model, attack, mode) (rate(revisao_request_latency_seconds_bucket[5s]))
+          ) > 0.04
+        for: 2s
+        labels: {severity: warning}
+        annotations:
+          summary: "p95 da janela de 5 s acima de 40 ms"
+      - alert: FalhasDeDependencia
+        expr: |
+          sum by (model, attack, mode) (rate(revisao_requests_total{outcome="failure"}[5s]))
+            / sum by (model, attack, mode) (rate(revisao_requests_total[5s])) > 0.05
+        for: 2s
+        labels: {severity: critical}
+        annotations:
+          summary: "Mais de 5% das requisições falharam na janela de 5 s"
+      - alert: CircuitBreakerAberto
+        expr: revisao_breaker_open == 1
+        labels: {severity: info}
+        annotations:
+          summary: "Circuit breaker aberto; atendimento pelo fallback"
+      - alert: QualidadeDosDadosDegradada
+        expr: revisao_data_quality_score < 0.98
+        labels: {severity: warning}
+        annotations:
+          summary: "Índice de qualidade efetivo abaixo de 0,98"
+      - alert: DetectorDeDadosAcimaDoLimiar
+        expr: revisao_detector_statistic > on (attack) revisao_detector_threshold
+        labels: {severity: warning}
+        annotations:
+          summary: "Estatística do detector acima do limiar calibrado"

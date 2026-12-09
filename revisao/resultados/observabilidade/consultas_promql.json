@@ -1,0 +1,9 @@
+{
+ "alertas_disparados": "ALERTS{alertstate=\"firing\"}",
+ "latencia_p95": "histogram_quantile(0.95, sum by (le, model, attack, mode) (rate(revisao_request_latency_seconds_bucket[5s])))",
+ "proporcao_falhas": "sum by (model, attack, mode) (rate(revisao_requests_total{outcome=\"failure\"}[5s])) / sum by (model, attack, mode) (rate(revisao_requests_total[5s]))",
+ "breaker_aberto": "revisao_breaker_open",
+ "qualidade": "revisao_data_quality_score",
+ "detector": "revisao_detector_statistic",
+ "limiar": "revisao_detector_threshold"
+}

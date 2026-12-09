@@ -1,0 +1,85 @@
+{"t": 1796830524.8576694, "kind": "suite_start", "seed": 31}
+{"t": 1796830555.3843596, "kind": "baseline", "model": "popularity"}
+{"t": 1796830581.2676964, "kind": "baseline", "model": "content_tags"}
+{"t": 1796830606.652895, "kind": "baseline", "model": "item_item"}
+{"t": 1796830631.9868448, "kind": "condition", "labels": ["popularity", "push_attack", "sem"], "ndcg": 0.003176}
+{"t": 1796830654.1882453, "kind": "condition", "labels": ["popularity", "push_attack", "com"], "ndcg": 0.00465}
+{"t": 1796830702.9808302, "kind": "condition", "labels": ["content_tags", "push_attack", "sem"], "ndcg": 0.008956}
+{"t": 1796830749.9986575, "kind": "condition", "labels": ["content_tags", "push_attack", "com"], "ndcg": 0.008956}
+{"t": 1796830797.9804704, "kind": "condition", "labels": ["item_item", "push_attack", "sem"], "ndcg": 0.013783}
+{"t": 1796830845.683349, "kind": "condition", "labels": ["item_item", "push_attack", "com"], "ndcg": 0.014295}
+{"t": 1796830870.161355, "kind": "condition", "labels": ["popularity", "nuke_attack", "sem"], "ndcg": 0.004958}
+{"t": 1796830892.3319495, "kind": "condition", "labels": ["popularity", "nuke_attack", "com"], "ndcg": 0.00465}
+{"t": 1796830939.527631, "kind": "condition", "labels": ["content_tags", "nuke_attack", "sem"], "ndcg": 0.008956}
+{"t": 1796830986.6320965, "kind": "condition", "labels": ["content_tags", "nuke_attack", "com"], "ndcg": 0.008956}
+{"t": 1796831033.9609659, "kind": "condition", "labels": ["item_item", "nuke_attack", "sem"], "ndcg": 0.013931}
+{"t": 1796831081.2158718, "kind": "condition", "labels": ["item_item", "nuke_attack", "com"], "ndcg": 0.014295}
+{"t": 1796831103.5425498, "kind": "condition", "labels": ["popularity", "data_corruption", "sem"], "ndcg": 0.005093}
+{"t": 1796831124.9498084, "kind": "condition", "labels": ["popularity", "data_corruption", "com"], "ndcg": 0.00465}
+{"t": 1796831164.2153602, "kind": "condition", "labels": ["content_tags", "data_corruption", "sem"], "ndcg": 0.009547}
+{"t": 1796831203.105264, "kind": "condition", "labels": ["content_tags", "data_corruption", "com"], "ndcg": 0.008956}
+{"t": 1796831242.9065866, "kind": "condition", "labels": ["item_item", "data_corruption", "sem"], "ndcg": 0.01811}
+{"t": 1796831282.3618517, "kind": "condition", "labels": ["item_item", "data_corruption", "com"], "ndcg": 0.014295}
+{"t": 1796831305.4523513, "kind": "condition", "labels": ["popularity", "distribution_drift", "sem"], "ndcg": 0.005578}
+{"t": 1796831326.8959167, "kind": "condition", "labels": ["popularity", "distribution_drift", "com"], "ndcg": 0.00465}
+{"t": 1796831365.6433454, "kind": "condition", "labels": ["content_tags", "distribution_drift", "sem"], "ndcg": 0.008872}
+{"t": 1796831404.4448788, "kind": "condition", "labels": ["content_tags", "distribution_drift", "com"], "ndcg": 0.008956}
+{"t": 1796831443.8543093, "kind": "condition", "labels": ["item_item", "distribution_drift", "sem"], "ndcg": 0.012185}
+{"t": 1796831483.3828924, "kind": "condition", "labels": ["item_item", "distribution_drift", "com"], "ndcg": 0.014295}
+{"t": 1796831487.787255, "kind": "fault_start", "labels": ["popularity", "latency_degradation", "sem"]}
+{"t": 1796831508.0296183, "kind": "fault_end", "labels": ["popularity", "latency_degradation", "sem"]}
+{"t": 1796831518.6988983, "kind": "condition", "labels": ["popularity", "latency_degradation", "sem"], "ndcg": 0.00465}
+{"t": 1796831523.1112359, "kind": "fault_start", "labels": ["popularity", "latency_degradation", "com"]}
+{"t": 1796831523.3804405, "kind": "breaker", "labels": ["popularity", "latency_degradation", "com"], "state": "open"}
+{"t": 1796831529.920681, "kind": "fault_end", "labels": ["popularity", "latency_degradation", "com"]}
+{"t": 1796831530.0060947, "kind": "breaker", "labels": ["popularity", "latency_degradation", "com"], "state": "closed"}
+{"t": 1796831540.581217, "kind": "condition", "labels": ["popularity", "latency_degradation", "com"], "ndcg": 0.00465}
+{"t": 1796831548.5320494, "kind": "fault_start", "labels": ["content_tags", "latency_degradation", "sem"]}
+{"t": 1796831575.2678125, "kind": "fault_end", "labels": ["content_tags", "latency_degradation", "sem"]}
+{"t": 1796831594.6018252, "kind": "condition", "labels": ["content_tags", "latency_degradation", "sem"], "ndcg": 0.008956}
+{"t": 1796831602.4701788, "kind": "fault_start", "labels": ["content_tags", "latency_degradation", "com"]}
+{"t": 1796831602.831587, "kind": "breaker", "labels": ["content_tags", "latency_degradation", "com"], "state": "open"}
+{"t": 1796831609.4738595, "kind": "fault_end", "labels": ["content_tags", "latency_degradation", "com"]}
+{"t": 1796831609.5838363, "kind": "breaker", "labels": ["content_tags", "latency_degradation", "com"], "state": "closed"}
+{"t": 1796831628.8447523, "kind": "condition", "labels": ["content_tags", "latency_degradation", "com"], "ndcg": 0.008023}
+{"t": 1796831637.759838, "kind": "fault_start", "labels": ["item_item", "latency_degradation", "sem"]}
+{"t": 1796831664.3005328, "kind": "fault_end", "labels": ["item_item", "latency_degradation", "sem"]}
+{"t": 1796831683.4353573, "kind": "condition", "labels": ["item_item", "latency_degradation", "sem"], "ndcg": 0.014295}
+{"t": 1796831692.3496084, "kind": "fault_start", "labels": ["item_item", "latency_degradation", "com"]}
+{"t": 1796831692.699267, "kind": "breaker", "labels": ["item_item", "latency_degradation", "com"], "state": "open"}
+{"t": 1796831699.318507, "kind": "fault_end", "labels": ["item_item", "latency_degradation", "com"]}
+{"t": 1796831699.419951, "kind": "breaker", "labels": ["item_item", "latency_degradation", "com"], "state": "closed"}
+{"t": 1796831718.5571191, "kind": "condition", "labels": ["item_item", "latency_degradation", "com"], "ndcg": 0.014652}
+{"t": 1796831722.9140277, "kind": "fault_start", "labels": ["popularity", "dependency_outage", "sem"]}
+{"t": 1796831729.16807, "kind": "fault_end", "labels": ["popularity", "dependency_outage", "sem"]}
+{"t": 1796831739.8423355, "kind": "condition", "labels": ["popularity", "dependency_outage", "sem"], "ndcg": 0.004294}
+{"t": 1796831744.19126, "kind": "fault_start", "labels": ["popularity", "dependency_outage", "com"]}
+{"t": 1796831744.4018018, "kind": "breaker", "labels": ["popularity", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831749.7474458, "kind": "breaker", "labels": ["popularity", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831749.8930416, "kind": "breaker", "labels": ["popularity", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831750.5957463, "kind": "fault_end", "labels": ["popularity", "dependency_outage", "com"]}
+{"t": 1796831750.959343, "kind": "breaker", "labels": ["popularity", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831761.265391, "kind": "condition", "labels": ["popularity", "dependency_outage", "com"], "ndcg": 0.00465}
+{"t": 1796831769.1196997, "kind": "fault_start", "labels": ["content_tags", "dependency_outage", "sem"]}
+{"t": 1796831777.4987836, "kind": "fault_end", "labels": ["content_tags", "dependency_outage", "sem"]}
+{"t": 1796831796.8844295, "kind": "condition", "labels": ["content_tags", "dependency_outage", "sem"], "ndcg": 0.007667}
+{"t": 1796831804.764116, "kind": "fault_start", "labels": ["content_tags", "dependency_outage", "com"]}
+{"t": 1796831805.0606687, "kind": "breaker", "labels": ["content_tags", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831810.414151, "kind": "breaker", "labels": ["content_tags", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831810.5997605, "kind": "breaker", "labels": ["content_tags", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831811.3035688, "kind": "fault_end", "labels": ["content_tags", "dependency_outage", "com"]}
+{"t": 1796831811.6905968, "kind": "breaker", "labels": ["content_tags", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831830.4087255, "kind": "condition", "labels": ["content_tags", "dependency_outage", "com"], "ndcg": 0.007637}
+{"t": 1796831839.2166102, "kind": "fault_start", "labels": ["item_item", "dependency_outage", "sem"]}
+{"t": 1796831847.5371187, "kind": "fault_end", "labels": ["item_item", "dependency_outage", "sem"]}
+{"t": 1796831866.7256324, "kind": "condition", "labels": ["item_item", "dependency_outage", "sem"], "ndcg": 0.014295}
+{"t": 1796831875.4572778, "kind": "fault_start", "labels": ["item_item", "dependency_outage", "com"]}
+{"t": 1796831875.6544743, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831877.7964573, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831877.9399776, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831879.0289888, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831879.213037, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "open"}
+{"t": 1796831881.9986823, "kind": "fault_end", "labels": ["item_item", "dependency_outage", "com"]}
+{"t": 1796831882.4260342, "kind": "breaker", "labels": ["item_item", "dependency_outage", "com"], "state": "closed"}
+{"t": 1796831900.990758, "kind": "condition", "labels": ["item_item", "dependency_outage", "com"], "ndcg": 0.013665}
+{"t": 1796831901.1347737, "kind": "suite_end", "seed": 31}

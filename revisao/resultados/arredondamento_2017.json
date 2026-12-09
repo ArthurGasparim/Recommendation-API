@@ -1,0 +1,8 @@
+{
+  "linhas_brutas": 981756,
+  "linhas_em_pares_repetidos": 4487,
+  "pares_repetidos": 2209,
+  "linhas_removidas_na_consolidacao": 2278,
+  "pares_com_media_terminada_em_meio": 553,
+  "pares_com_resultado_diferente": 335
+}
