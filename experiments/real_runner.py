@@ -483,17 +483,14 @@ def _popular_ranking(training: pd.DataFrame) -> list[int]:
 
 
 def _recommend_content_tags(
-    user_id: int,
-    training: pd.DataFrame,
+    user_ratings: pd.DataFrame,
     top_k: int,
     content_index: _ContentTagIndex,
     wanted_books: set[int],
 ) -> list[int]:
     """Calcula Jaccard em lote, sem iterar pelos 10 mil livros em Python."""
 
-    user_ratings = training[training["user_id"] == user_id].sort_values(
-        "rating", ascending=False
-    )
+    user_ratings = user_ratings.sort_values("rating", ascending=False)
     seen = set(user_ratings["book_id"].astype(int).tolist())
     seed_rows: list[int] = []
     weights: list[float] = []
@@ -551,6 +548,7 @@ def _recommend(
     model: str,
     user_id: int,
     training: pd.DataFrame,
+    user_ratings: pd.DataFrame,
     books_df: pd.DataFrame,
     to_read_df: pd.DataFrame,
     top_k: int,
@@ -559,15 +557,12 @@ def _recommend(
     content_index: _ContentTagIndex,
     wanted_by_user: dict[int, set[int]],
 ) -> list[int]:
-    seen = set(
-        training[training["user_id"] == user_id]["book_id"].astype(int).tolist()
-    )
+    seen = set(user_ratings["book_id"].astype(int).tolist())
     if model == "popularity":
         return [book for book in popularity if book not in seen][:top_k]
     if model == "content_tags":
         return _recommend_content_tags(
-            user_id,
-            training,
+            user_ratings,
             top_k,
             content_index,
             wanted_by_user.get(user_id, set()),
@@ -610,6 +605,15 @@ def _evaluate(
     recommended_items: set[int] = set()
     latency_injections = max(1, math.ceil(len(cohort) * request.intensity))
     outage_probability = max(0.08, min(0.60, request.intensity * 2))
+    # Indexa uma única vez as avaliações dos usuários da coorte; filtrar o
+    # DataFrame inteiro a cada usuário custava O(|treino|) por requisição.
+    empty_ratings = training.iloc[0:0]
+    ratings_by_user = {
+        int(user_id): frame
+        for user_id, frame in training[training["user_id"].isin(cohort)].groupby(
+            "user_id", sort=False
+        )
+    }
 
     for index, user_id in enumerate(cohort):
         started = time.perf_counter()
@@ -630,7 +634,7 @@ def _evaluate(
                 failed = True
             elif observability_active:
                 seen = set(
-                    training[training["user_id"] == user_id]["book_id"].astype(int)
+                    ratings_by_user.get(int(user_id), empty_ratings)["book_id"].astype(int)
                 )
                 recommendations = [book for book in popularity if book not in seen][
                     : request.top_k
@@ -641,6 +645,7 @@ def _evaluate(
                 request.model,
                 user_id,
                 training,
+                ratings_by_user.get(int(user_id), empty_ratings),
                 books_df,
                 to_read_df,
                 request.top_k,

@@ -132,8 +132,7 @@ def test_vectorized_content_model_preserves_recommendation_order():
             count=request.top_k,
         )
         vectorized = _recommend_content_tags(
-            user_id,
-            context.training,
+            context.training[context.training["user_id"] == user_id],
             request.top_k,
             context.content_index,
             context.wanted_by_user.get(user_id, set()),

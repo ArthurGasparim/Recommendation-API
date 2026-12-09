@@ -264,11 +264,16 @@ def get_recommendation_user_based(
         return _popular_books(books_df, set(), count)
 
     ratings = user_row.data.astype(float)
-    similarities = (
-        model.normalized_items @ model.normalized_items[rated_columns].T
-    ).toarray()
-    scores = similarities @ ratings
-    denominator = np.abs(similarities).sum(axis=1)
+    # As notas são positivas (1 a 5), logo todos os cossenos são >= 0 e
+    # |sim| = sim. Assim, numerador e denominador da média ponderada saem de
+    # dois produtos matriz-vetor, sem materializar a matriz itens × avaliados:
+    #   Σ_j sim(i,j)·r_uj = N · (N_avaliadosᵀ · r)
+    #   Σ_j |sim(i,j)|    = N · (N_avaliadosᵀ · 1)
+    rated_items = model.normalized_items[rated_columns]
+    user_space = rated_items.T @ np.column_stack([ratings, np.ones_like(ratings)])
+    projected = model.normalized_items @ user_space
+    scores = np.asarray(projected[:, 0], dtype=float).ravel()
+    denominator = np.asarray(projected[:, 1], dtype=float).ravel()
     scores = np.divide(
         scores,
         denominator,
