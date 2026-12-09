@@ -1117,7 +1117,7 @@ def main() -> None:
         f"o sistema operacional, a CPU ({ambiente['cpu']}, {ambiente['logical_cpus']} núcleos lógicos) e a memória "
         f"({br(ambiente['memory_gib'], 1)} GiB). Esses registros, os resultados por semente e as tabelas agregadas "
         "compõem o material suplementar, disponível com o código-fonte em "
-        "https://github.com/ArthurGasparim/Recommendation-API (pasta revisao/resultados).")
+        "https://github.com/ArthurGasparim/Recommendation-API/tree/artigo-revisado/revisao/resultados.")
 
     # ------------------------------------------------------------- 4.1
     p41a, p41b = T.resultados_41()
