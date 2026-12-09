@@ -76,3 +76,21 @@ def test_unknown_user_receives_cold_start_ranking():
 
     assert result == [10, 20]
 
+
+
+def test_collaborative_ties_are_broken_by_book_id():
+    # O usuário 1 avaliou só o livro 10; os livros 30, 20 e 40 são vizinhos
+    # com a mesma configuração de notas, portanto recebem o mesmo escore.
+    ratings = pd.DataFrame(
+        {
+            "user_id": [1, 2, 2, 2, 2],
+            "book_id": [10, 10, 30, 20, 40],
+            "rating": [5, 4, 4, 4, 4],
+        }
+    )
+    books = pd.DataFrame({"id": [10, 20, 30, 40], "average_rating": [4.0] * 4})
+    first = get_recommendation_user_based(1, ratings, books, count=3)
+    shuffled = get_recommendation_user_based(
+        1, ratings.sample(frac=1, random_state=7), books, count=3
+    )
+    assert first == shuffled == [20, 30, 40]

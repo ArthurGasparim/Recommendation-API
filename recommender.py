@@ -283,7 +283,10 @@ def get_recommendation_user_based(
     scores[rated_columns] = -np.inf
 
     available_book_ids = set(books_df["id"].astype(int).tolist())
-    ranked_columns = np.argsort(scores)[::-1]
+    # Empates são frequentes (ex.: todos os vizinhos com a mesma nota geram o
+    # mesmo escore). Arredonda-se o ruído de ponto flutuante e desempata-se
+    # pelo book_id, para que o Top-K não dependa da ordem do argsort.
+    ranked_columns = np.lexsort((model.book_ids, -np.round(scores, 12)))
     recommendations: list[int] = []
     for column in ranked_columns:
         if not np.isfinite(scores[column]) or scores[column] <= 0:
