@@ -21,3 +21,8 @@ Fonte da conferência entre colchetes. "OK" = autores, título, veículo, volume
 | ZAJĄC, Z. *goodbooks-10k*: a new dataset for book recommendations. GitHub, 2017. Repositório, commit 6dd165b555a7b47b2dd36743a425776e641ff50c. Disponível em: https://github.com/zygmuntz/goodbooks-10k. Acesso em: 9 dez. 2026. | OK [git ls-remote, README: "ratings sorted by time"] |
 
 Removidas: FURUYA; FURUYA (2020) e XAVIER et al. (2021) (comentário 6).
+
+## Atualização (2026-12-09, tarde)
+
+- SRIDHARAN: busca indica Sebastopol, CA; 1. ed.; ISBN impresso 9781492033424 (WorldCat OCLC 1044741317; Princeton). Páginas primárias bloqueadas para leitura automática (WorldCat 403; O'Reilly 403; Princeton com verificação humana). Mantido "[S. l.]" sem ISBN até conferência manual.
+- YURDAKUL: página do repositório lida (PhD, Statistics, abr. 2018; orientador J. D. Naranjo; resumo cita os limiares 0,10 e 0,25). PDF não lido (403 ao leitor; download bloqueado pela política de permissões). Fórmula da Eq. 9 não conferida no texto completo.

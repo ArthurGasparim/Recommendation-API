@@ -63,7 +63,7 @@ function Home(){
                 </Style.Section>
 
                 <Style.Section>
-                    <Style.SectionTitle>Recomendações Item Based</Style.SectionTitle>
+                    <Style.SectionTitle>Recomendações por conteúdo</Style.SectionTitle>
                     <Style.InputGroup>
                         <input id='idIB' type='number' placeholder="ID do Livro"/>
                         <button onClick={recommendacoesIB}>Buscar</button>
@@ -82,7 +82,7 @@ function Home(){
                 </Style.Section>
 
                 <Style.Section>
-                    <Style.SectionTitle>Recomendações User Based</Style.SectionTitle>
+                    <Style.SectionTitle>Recomendações colaborativas (item-item)</Style.SectionTitle>
                     <Style.InputGroup>
                         <button disabled={!id} onClick={recommendacoesUB}>Recomendar para mim</button>
                     </Style.InputGroup>

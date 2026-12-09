@@ -607,7 +607,8 @@ class Texto:
 # Edição do documento
 # ----------------------------------------------------------------------------
 
-def substituir_imagem(doc: TrackedDocument, legenda_p, nova: Path, nome_media: str) -> None:
+def substituir_imagem(doc: TrackedDocument, legenda_p, nova: Path, nome_media: str,
+                      largura_cm: float | None = None) -> None:
     """Exclui (com marca) o desenho do parágrafo seguinte à legenda e insere a nova imagem."""
     alvo = legenda_p.getnext()
     while alvo is not None and not list(alvo.iter(q("w:drawing"))):
@@ -633,7 +634,8 @@ def substituir_imagem(doc: TrackedDocument, legenda_p, nova: Path, nome_media: s
         w, h = img.size
     for ext in novo_run.iter("{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}extent",
                              "{http://schemas.openxmlformats.org/drawingml/2006/main}ext"):
-        cx = int(ext.get("cx"))
+        cx = int(largura_cm * 360000) if largura_cm else int(ext.get("cx"))
+        ext.set("cx", str(cx))
         ext.set("cy", str(int(cx * h / w)))
     for doc_pr in novo_run.iter("{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}docPr"):
         doc_pr.set("id", str(9000 + int(novo_id[3:])))
@@ -941,9 +943,7 @@ def main() -> None:
     doc.replace_paragraph(
         P("A aplicação disponibiliza catálogo, detalhes de livros"),
         "A aplicação oferece catálogo, detalhes de livros, avaliações, tags, lista “quero ler” e recomendações por "
-        "livro e por usuário. Na tela da Figura 2, o rótulo “Recomendações User Based” designa as recomendações "
-        "geradas para o usuário autenticado pelo modelo item-item; não se trata de filtragem colaborativa baseada em "
-        "usuários, que não foi implementada. O empacotamento usa Docker, e os *manifests* permitem execução em "
+        "livro e por usuário (Figura 2). O empacotamento usa Docker, e os *manifests* permitem execução em "
         "Kubernetes ou Amazon EKS; o ambiente em nuvem foi usado temporariamente e removido após os testes.")
     doc.replace_paragraph(
         P("A API é instrumentada com contadores, gauges"),
@@ -1176,6 +1176,11 @@ def main() -> None:
     substituir_imagem(doc, cap_f4, op.figuras / "figura4.png", "image_rev4.png")
     cap_f3 = P("Figura 3 – Fluxo da comparação experimental pareada")
     substituir_imagem(doc, cap_f3, op.figuras / "figura3.png", "image_rev3.png")
+    # Figura 2 recapturada com os rótulos corrigidos na interface (revisao/figuras/figura2.py)
+    cap_f2 = P("Figura 2 – Tela de catálogo da aplicação BookMarket")
+    doc.replace(cap_f2, "Tela de catálogo da aplicação BookMarket",
+                "Recomendações por conteúdo e colaborativas na aplicação BookMarket")
+    substituir_imagem(doc, cap_f2, op.figuras / "figura2.png", "image_rev2.png", largura_cm=9.0)
     ajustar_rel_tipo_png(op.trabalho)
 
     # ------------------------------------------------------------- 4.5
