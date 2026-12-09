@@ -319,3 +319,34 @@ def test_infrastructure_response_uses_breaker_and_reports_slo(attack_type):
     assert measured["breaker"] is not None
     assert measured["fraction_above_slo"] is not None
     assert measured["latency_mean_ms"] >= 0
+
+
+def test_target_instrumentation_is_outside_measured_latency(monkeypatch):
+    """O cálculo da posição do item-alvo não pode entrar na latência medida;
+    caso contrário, o estado inicial (que mede o alvo) fica mais lento que
+    os cenários de infraestrutura (que não o medem)."""
+    import time
+
+    import experiments.real_runner as runner
+
+    original = runner._target_rank
+
+    def slow_target_rank(*args, **kwargs):
+        time.sleep(0.02)
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(runner, "_target_rank", slow_target_rank)
+    books, ratings, to_read = realistic_frames()
+    request = RealExperimentRequest(
+        model="item_item",
+        attack_type="push_attack",
+        with_observability=False,
+        intensity=0.05,
+        seed=11,
+        sample_users=10,
+        top_k=5,
+    )
+    result = run_real_experiment(request, books, ratings, to_read)
+    assert result["target_effect"]["eligible_users"] > 0
+    assert result["baseline"]["latency_p50_ms"] < 20
+    assert result["measured"]["latency_p50_ms"] < 20

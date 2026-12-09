@@ -1259,6 +1259,25 @@ def _evaluate(
     def personalized(user_id: int, user_frame: pd.DataFrame, seen: set[int]) -> list[int]:
         nonlocal fill_users, fill_positions
         if model_id in {"popularity", "popularity_count"}:
+            return [book for book in primary_ranking if book not in seen][:top_k]
+        if model_id == "content_tags":
+            scores, seen_content = _content_scores(
+                user_frame, content_index, wanted_by_user.get(user_id, set()), content_weights
+            )
+            rows = _content_order(content_index, scores, seen_content)
+            return content_index.book_ids[rows[:top_k]].astype(int).tolist()
+        recommendations, filled = rank_item_based(
+            user_id, books_df, collaborative_model, top_k, available_book_ids
+        )
+        if filled:
+            fill_users += 1
+            fill_positions += filled
+        return recommendations
+
+    def record_target_stats(user_id: int, user_frame: pd.DataFrame, seen: set[int]) -> None:
+        """Posição e escore do item-alvo. Chamado fora do trecho cronometrado,
+        para que a instrumentação do alvo não entre na latência medida."""
+        if model_id in {"popularity", "popularity_count"}:
             ranking = [book for book in primary_ranking if book not in seen]
             for target, stats in target_stats.items():
                 if target in seen:
@@ -1267,32 +1286,25 @@ def _evaluate(
                 if target in popularity_stats.index:
                     stats["ranks"].append(ranking.index(target) + 1)
                     stats["scores"].append(float(popularity_stats.at[target, "score"]))
-            return ranking[:top_k]
+            return
         if model_id == "content_tags":
             scores, seen_content = _content_scores(
                 user_frame, content_index, wanted_by_user.get(user_id, set()), content_weights
             )
             rows = _content_order(content_index, scores, seen_content)
-            if target_stats:
-                ordered_ids = content_index.book_ids[rows]
-                for target, stats in target_stats.items():
-                    if target in seen_content:
-                        continue
-                    stats["eligible"] += 1
-                    rank = _target_rank(ordered_ids, target)
-                    if rank is not None:
-                        stats["ranks"].append(rank)
-                    row = content_index.book_to_row.get(target)
-                    if row is not None:
-                        stats["scores"].append(float(scores[row]))
-            return content_index.book_ids[rows[:top_k]].astype(int).tolist()
-        recommendations, filled = rank_item_based(
-            user_id, books_df, collaborative_model, top_k, available_book_ids
-        )
-        if filled:
-            fill_users += 1
-            fill_positions += filled
-        if target_stats and collaborative_model is not None:
+            ordered_ids = content_index.book_ids[rows]
+            for target, stats in target_stats.items():
+                if target in seen_content:
+                    continue
+                stats["eligible"] += 1
+                rank = _target_rank(ordered_ids, target)
+                if rank is not None:
+                    stats["ranks"].append(rank)
+                row = content_index.book_to_row.get(target)
+                if row is not None:
+                    stats["scores"].append(float(scores[row]))
+            return
+        if collaborative_model is not None:
             result = item_based_scores(collaborative_model, user_id)
             if result is not None:
                 scores, _ = result
@@ -1307,7 +1319,6 @@ def _evaluate(
                     column = collaborative_model.book_to_column.get(target)
                     if column is not None:
                         stats["scores"].append(float(scores[column]))
-        return recommendations
 
     for index, user_id in enumerate(cohort):
         started = time.perf_counter()
@@ -1338,12 +1349,14 @@ def _evaluate(
             if breaker is not None:
                 breaker.record(index, success=not failed and not slow)
 
+        elapsed_ms = (time.perf_counter() - started) * 1000
+        latencies_ms.append(elapsed_ms)
+
+        if target_stats and route != "fallback" and not failed:
+            record_target_stats(int(user_id), user_frame, seen)
         for target, stats in target_stats.items():
             if target in recommendations[:top_k]:
                 stats["hits"] += 1
-
-        elapsed_ms = (time.perf_counter() - started) * 1000
-        latencies_ms.append(elapsed_ms)
         if event_callback is not None:
             event_callback(
                 "request",
