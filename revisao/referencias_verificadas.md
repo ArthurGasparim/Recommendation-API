@@ -26,3 +26,8 @@ Removidas: FURUYA; FURUYA (2020) e XAVIER et al. (2021) (comentário 6).
 
 - SRIDHARAN: busca indica Sebastopol, CA; 1. ed.; ISBN impresso 9781492033424 (WorldCat OCLC 1044741317; Princeton). Páginas primárias bloqueadas para leitura automática (WorldCat 403; O'Reilly 403; Princeton com verificação humana). Mantido "[S. l.]" sem ISBN até conferência manual.
 - YURDAKUL: página do repositório lida (PhD, Statistics, abr. 2018; orientador J. D. Naranjo; resumo cita os limiares 0,10 e 0,25). PDF não lido (403 ao leitor; download bloqueado pela política de permissões). Fórmula da Eq. 9 não conferida no texto completo.
+
+## Conferência manual (2026-12-09, pelo autor)
+
+- SRIDHARAN: registro do WorldCat (OCLC 1044741317) visto no navegador: "eBook, inglês, 2018; Edição: First edition; Editora: O'Reilly Media, Sebastopol, CA, 2018". Cidade confirmada: a referência passa a "Sebastopol: O’Reilly Media, 2018". O ISBN não aparece no registro e segue omitido (é opcional na NBR 6023).
+- YURDAKUL: PDF da tese lido. Eq. (1.2), p. 2: PSI(Y_b, Y; B) = Σ_{i=1}^{B} (y_i − y_{b_i}) ln(y_i / y_{b_i}), com y = proporções do alvo e y_b = proporções da base, log natural. A Def. 1.1.1 (p. 3) e o Lema 1.2.1 (p. 6, PSI como soma das duas divergências KL) confirmam. A Equação 9 do artigo, Σ (a_k − e_k) ln(a_k/e_k), com a = lote (alvo) e e = treino (base), é idêntica. Resumo e p. 1: limiares práticos 0,10 e 0,25. A tese é "Doctor of Philosophy, Statistics, April 2018". OK.
